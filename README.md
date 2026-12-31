@@ -1,5 +1,4 @@
-## Hi there 👋
-
+I spend most of my time researching, writing code, playing the organ, composing music, and getting lost in digital design.
 <!--
 **javiergomezjimenez/javiergomezjimenez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
